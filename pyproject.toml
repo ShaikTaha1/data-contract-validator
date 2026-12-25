@@ -1,0 +1,9 @@
+[project]
+name = "data-contract-validator"
+version = "0.1.0"
+description = "Declarative data contract validator enforcing schema evolution rules, types, enums, uniqueness, and regex constraints."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+contract-check = "data_contracts.cli:main"

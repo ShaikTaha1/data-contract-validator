@@ -1,0 +1,12 @@
+{
+  "name": "orders_gold_feed",
+  "version": "1.2.0",
+  "allow_additional_columns": true,
+  "columns": {
+    "order_id": {"type": "string", "nullable": false, "unique": true, "pattern": "^ORD-[0-9]+$"},
+    "order_date": {"type": "iso_date", "nullable": false},
+    "amount_usd": {"type": "float", "nullable": false, "min": 0},
+    "status": {"type": "string", "nullable": false, "allowed": ["pending", "completed", "refunded"]},
+    "discount_code": {"type": "string", "nullable": true}
+  }
+}
