@@ -19,7 +19,7 @@ def _load_records(data_path: Path) -> tuple[list[str], list[dict[str, Any]]]:
         records = [json.loads(line) for line in data_path.read_text(encoding="utf-8").splitlines() if line.strip()]
         headers: list[str] = []
         for rec in records:
-            for k in rec.keys():
+            for k in rec:
                 if k not in headers:
                     headers.append(k)
         return headers, records
