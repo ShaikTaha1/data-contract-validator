@@ -1,5 +1,8 @@
 # Data Contract Validator
 
+<p align="center"><img src="./assets/contract-gate.svg" alt="Data Contract Validator — Breaking-Change Gate" width="100%" /></p>
+
+
 [![CI](https://github.com/ShaikTaha1/data-contract-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/data-contract-validator/actions)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
@@ -25,3 +28,8 @@ python3 -m data_contracts.cli validate --contract sample_data/orders_contract.js
 python3 -m data_contracts.cli validate --contract sample_data/orders_contract.json --data sample_data/orders_breaking.csv
 python3 -m unittest discover -s tests -v
 ```
+
+## Production Hygiene (`v1.0.0`)
+
+- [`Dockerfile`](Dockerfile) · [`docs/ADR-001.md`](docs/ADR-001.md) · [`SECURITY.md`](SECURITY.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- Python `3.11` / `3.12` / `3.13` GitHub Actions matrix CI
